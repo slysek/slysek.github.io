@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Szymon Łysek</title>
+<meta name="description" content="Szymon Łysek: AI and quantum computing researcher, Warsaw.">
+<style>
+  :root { color-scheme: dark; --bg: #07080c; --fg: #c3cad6; --hi: #eef1f6; --dim: #5f677a; --ket: #b392f0; --link: #79c0ff; }
+  body { margin: 0; padding: 32px 16px 64px; background: var(--bg); color: var(--fg); font: 15px/1.6 ui-monospace, "JetBrains Mono", "Cascadia Mono", Menlo, Consolas, monospace; }
+  main { max-width: 86ch; margin: 0 auto; }
+  h1, h2, p, ul, pre { margin: 0; font: inherit; }
+  pre.circuit { line-height: 1.15; color: var(--dim); overflow-x: auto; margin-bottom: 1em; }
+  pre.circuit b { color: var(--ket); font-weight: normal; }
+  h1 { color: var(--hi); font-weight: bold; margin-top: .6em; }
+  h2 { color: var(--ket); margin-top: 2em; margin-bottom: .4em; }
+  ul { list-style: none; padding: 0; }
+  li { padding-left: 2ch; text-indent: -2ch; }
+  .bullets li::before { content: "· "; color: var(--dim); }
+  .entry + .entry { margin-top: 1em; }
+  .hi { color: var(--hi); }
+  .dim { color: var(--dim); }
+  a { color: var(--link); text-decoration: none; }
+  a:hover, a:focus-visible { text-decoration: underline; }
+  footer { margin-top: 3em; }
+</style>
+</head>
+<body>
+<main>
+
+<pre class="circuit" aria-hidden="true">
+     ┌───┐            ┌─┐
+ <b>ai</b>: ┤ H ├──■─────────┤M├───────
+     └───┘┌─┴─┐       └╥┘┌─┐
+ <b>qc</b>: ─────┤ X ├──■─────╫─┤M├────
+          └───┘┌─┴─┐   ║ └╥┘┌─┐
+<b>opt</b>: ──────────┤ X ├───╫──╫─┤M├─
+               └───┘   ║  ║ └╥┘
+c: 3/══════════════════╩══╩══╩══
+                       0  1  2</pre>
+
+<h1>Szymon Łysek</h1>
+<p>AI &amp; Quantum Computing Researcher · Technical Co-founder · M.Sc. Student</p>
+<p class="dim">Warsaw, Poland · <a href="https://github.com/slysek">github.com/slysek</a></p>
+
+<h2>|profile⟩</h2>
+<p>Researcher at the Center for Theoretical Physics of the Polish Academy of Sciences (CFT PAS) and engineering physics student at Warsaw University of Technology. I work at the intersection of agentic AI, numerical optimization and quantum computing, with an emphasis on reproducible experiments, automated verification and real-world deployment. I am particularly interested in evaluating when AI agents improve scientific problem-solving and how their outputs can be independently validated.</p>
+
+<h2>|experience⟩</h2>
+<div class="entry">
+  <p><span class="hi">Researcher</span> · Center for Theoretical Physics, Polish Academy of Sciences · Warsaw <span class="dim">t ∈ [2024-10, now)</span></p>
+  <ul class="bullets">
+    <li>Develop open-source tools for hardware-aware quantum circuit synthesis, compilation and benchmarking.</li>
+    <li>Design and execute experiments on IBM and IQM quantum processors, including multi-qutrit circuits, Bell measurements and error mitigation.</li>
+    <li>Investigate AI-assisted optimization of quantum circuits and highly entangled quantum states, comparing single-agent, multi-agent and evolutionary approaches.</li>
+  </ul>
+</div>
+<div class="entry">
+  <p><span class="hi">Co-founder &amp; Technical Lead</span> · Menteris <span class="dim">t ∈ [2026, now)</span></p>
+  <ul class="bullets">
+    <li>Develop computer-vision solutions for industrial environments, including YOLO-based detection and CPU-based edge inference.</li>
+    <li>Design privacy-conscious deployment and end-to-end technical prototypes for real-world use.</li>
+  </ul>
+</div>
+<div class="entry">
+  <p><span class="hi">Research Intern, HEP / ML</span> · Institute of Nuclear Physics, Polish Academy of Sciences · Kraków <span class="dim">t ∈ [2024-07, 2024-08]</span></p>
+  <ul class="bullets">
+    <li>Built an autoencoder-based anomaly detection workflow for ATLAS double-Higgs analysis; analysis significance 0.394 → 1.372.</li>
+  </ul>
+</div>
+
+<h2>|projects⟩</h2>
+<ul class="bullets">
+  <li><span class="hi">Agentic AI for scientific discovery</span>: ongoing research comparing LLM agents and hybrid evolutionary search for mathematical and quantum optimization. Focus on objective-based evaluation, reproducible benchmarks, candidate verification and compute efficiency.</li>
+  <li><a href="https://github.com/slysek/QuditsOnQubits">QuditsOnQubits</a>: open-source framework for benchmarking encodings of higher-dimensional quantum systems on qubit hardware, with automated correctness, fidelity and leakage checks.</li>
+  <li><a href="https://github.com/slysek/ga_quantum">Genetic quantum optimization</a>: hybrid evolutionary and numerical optimization for quantum circuits and states.</li>
+  <li><span class="hi">Quantum error correction</span>: team solution at Junction QHack using error-correction simulations, decoding and hardware experiments (distance-3 surface code on IQM, Stim, PyMatching, CUDA-Q).</li>
+  <li><span class="hi">Quantum architecture benchmarking</span>: routing and compilation performance across 12,672 circuit transpilations on five 36-qubit topologies.</li>
+</ul>
+
+<h2>|awards⟩</h2>
+<ul class="bullets">
+  <li>Winner, IQM Quantum Error Correction Challenge, Junction QHack 2026 (team).</li>
+  <li>1st place, IBM Quantum Road to Practitioner (R2P), final capstone project (team, 2026).</li>
+</ul>
+
+<h2>|education⟩</h2>
+<ul class="bullets">
+  <li><span class="hi">M.Sc. Engineering Physics</span>, Modeling and Data Exploration · Warsaw University of Technology <span class="dim">t ∈ [2026, 2027], in progress</span></li>
+  <li><span class="hi">B.Eng. Engineering Physics</span> · Warsaw University of Technology <span class="dim">t ∈ [2022, 2026]</span><br>thesis: <em>Implementation and Analysis of Multi-Qudit Graph States on Quantum Computers</em></li>
+</ul>
+
+<h2>|skills⟩</h2>
+<ul class="bullets">
+  <li><span class="hi">ai/ml</span>: LLM agents, agent evaluation, evolutionary search, PyTorch, computer vision, time-series ML</li>
+  <li><span class="hi">scientific</span>: Python, C++, NumPy, SciPy, numerical optimization, statistical analysis</li>
+  <li><span class="hi">quantum</span>: Qiskit, CUDA-Q, Stim, PyMatching, quantum compilation, error correction and mitigation</li>
+  <li><span class="hi">engineering</span>: Git, Linux, automated testing, reproducible benchmarking, edge deployment</li></ul>
+
+<h2>|interests⟩</h2>
+<p>Reliable agentic AI ⊗ automated scientific discovery ⊗ AI safety and verification ⊗ multi-agent systems ⊗ quantum information and optimization</p>
+
+<footer class="dim">⟨ψ|ψ⟩ = 1 · last measured Nov 2026</footer>
+
+</main>
+</body>
+</html>
